@@ -99,12 +99,6 @@ analise-leads-mercado-automotivo/
 └── README.md
 ```
 
-## Disponibilidade dos dados
-
-A base de dados original utilizada durante o desenvolvimento não está mais disponível. Por esse motivo, este repositório reúne a documentação do projeto, as evidências das consultas e dos resultados, além do dashboard interativo desenvolvido no Excel.
-
-Não estão disponíveis os arquivos necessários para reproduzir integralmente a análise desde a base original.
-
 ---
 
 **Projeto desenvolvido com foco em Análise de Dados, SQL e geração de insights para negócios.**
