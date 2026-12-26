@@ -1,5 +1,8 @@
-
 # Análise de Leads e Comportamento de Usuários em Plataforma de Veículos
+
+Análise de perfil de leads e comportamento de navegação em uma plataforma do mercado automotivo utilizando **SQL (PostgreSQL)** e **Excel**.
+
+---
 
 ## Sobre o projeto
 
@@ -19,14 +22,14 @@ Por meio de consultas SQL e visualização de dados no Excel, foram explorados i
 
 ## Análises realizadas
 
-**Perfil dos leads**
+### Perfil dos leads
 
 - Distribuição dos leads por gênero.
 - Situação profissional dos usuários.
 - Distribuição por faixa etária.
 - Distribuição por faixa salarial.
 
-**Comportamento de navegação**
+### Comportamento de navegação
 
 - Classificação dos veículos visitados entre novos e seminovos.
 - Identificação da idade dos veículos mais acessados.
@@ -34,14 +37,15 @@ Por meio de consultas SQL e visualização de dados no Excel, foram explorados i
 
 ## Principais insights identificados
 
-| Indicador             | Principal resultado                                        |
-| --------------------- | ---------------------------------------------------------- |
-| Faixa etária          | Concentração de leads entre 20 e 40 anos                   |
-| Situação profissional | Predominância de profissionais CLT                         |
-| Faixa salarial        | Maior concentração entre R$ 5 mil e R$ 10 mil              |
-| Tipo de veículo       | Forte interesse por seminovos                              |
-| Idade dos veículos    | Maior volume de visitas em veículos com 8 a 10 anos de uso |
-| Marcas e modelos      | Identificação dos veículos mais buscados na plataforma     |
+| Indicador | Principal resultado |
+| --- | --- |
+| **Gênero** | Maioria feminina: **60%** mulheres (15.106) contra **40%** homens (10.003) |
+| **Faixa etária** | Concentração de leads entre **20 e 40 anos (49%)**, seguidos por **40 a 60 anos (30%)** |
+| **Situação profissional** | Forte predominância de profissionais **CLT (65%)** |
+| **Faixa salarial** | Maior concentração entre **R$ 5 mil e R$ 10 mil (71%)** |
+| **Tipo de veículo** | Forte interesse por **seminovos (96% / 29.418 visitas)** frente a **novos (4% / 1.162 visitas)** |
+| **Idade dos veículos** | Maior volume de visitas em veículos de **8 a 10 anos (25%)** e **acima de 10 anos (23%)** |
+| **Marcas e modelos** | Destaque para **Fiat** (Palio, Uno, Siena), **Volkswagen** (Gol, Fox, Voyage), **Chevrolet** (Celta, Prisma, Onix), **Ford** (Fiesta, Ka) e **Renault** (Sandero, Logan) |
 
 ## Tecnologias e ferramentas
 
@@ -52,7 +56,7 @@ Por meio de consultas SQL e visualização de dados no Excel, foram explorados i
 ## Técnicas aplicadas
 
 - **CTEs (Common Table Expressions):** organização e modularização das consultas.
-- **CASE WHEN:** criação de categorias, como faixas etárias, salariais e classificação dos veículos.
+- **CASE WHEN:** criação de categorias, como faixas etárias, faixas salariais e classificação dos veículos.
 - **Agregações:** consolidação de informações e identificação de padrões.
 - **Cálculo de proporções:** análise percentual da distribuição dos leads.
 - **Regras de negócio:** classificação dos dados para facilitar a interpretação dos resultados.
@@ -61,23 +65,23 @@ Por meio de consultas SQL e visualização de dados no Excel, foram explorados i
 
 ### Consultas SQL
 
-Registro das consultas utilizadas na exploração e análise dos dados.
+Registro das 7 consultas utilizadas na exploração e análise dos dados no PostgreSQL:
 
-
+![Consultas SQL utilizadas na análise](imagens/queries.png)
 
 ### Resultados das consultas
 
-Exemplos dos resultados obtidos durante a execução das consultas.
+Tabelas consolidadas com os resultados obtidos a partir da execução das consultas:
 
-
+![Resultados consolidados das consultas SQL](imagens/output.png)
 
 ### Dashboard interativo
 
-Visualização consolidada dos principais indicadores e resultados da análise.
+Visualização consolidada dos principais indicadores de perfil dos leads e comportamento de navegação:
 
+![Dashboard interativo de análise de leads](imagens/dashboard.png)
 
-
-**Arquivo do dashboard:** disponível na pasta `dashboard` deste repositório.
+**Arquivo do dashboard:** [dashboard/dashboard.xlsx](dashboard/dashboard.xlsx)
 
 ## Estrutura do projeto
 
@@ -104,7 +108,3 @@ Não estão disponíveis os arquivos necessários para reproduzir integralmente 
 ---
 
 **Projeto desenvolvido com foco em Análise de Dados, SQL e geração de insights para negócios.**
-=======
-# analise-leads-mercado-automotivo
-Análise de leads e comportamento de usuários em uma plataforma automotiva utilizando SQL (PostgreSQL) e Excel.
-
