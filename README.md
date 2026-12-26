@@ -65,7 +65,7 @@ Por meio de consultas SQL e visualização de dados no Excel, foram explorados i
 
 ### Consultas SQL
 
-Registro das 7 consultas utilizadas na exploração e análise dos dados no PostgreSQL:
+Registro das 7 consultas utilizadas na exploração e análise dos dados no PostgreSQL — código completo disponível em [sql/analise_leads.sql](sql/analise_leads.sql):
 
 ![Consultas SQL utilizadas na análise](imagens/queries.png)
 
@@ -95,6 +95,9 @@ analise-leads-mercado-automotivo/
 │   ├── dashboard.png
 │   ├── output.png
 │   └── queries.png
+│
+├── sql/
+│   └── analise_leads.sql
 │
 └── README.md
 ```
