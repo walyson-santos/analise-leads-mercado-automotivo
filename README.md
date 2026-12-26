@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Análise de Leads e Comportamento de Usuários em Plataforma de Veículos
 
 ## Sobre o projeto
@@ -107,4 +107,4 @@ Não estão disponíveis os arquivos necessários para reproduzir integralmente 
 =======
 # analise-leads-mercado-automotivo
 Análise de leads e comportamento de usuários em uma plataforma automotiva utilizando SQL (PostgreSQL) e Excel.
->>>>>>> 09acc93602bd33c58d42dab916442c796361ac68
+
